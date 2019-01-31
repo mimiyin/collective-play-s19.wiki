@@ -6,7 +6,7 @@
 
 ***
 
-We're going to customize the keyboard shortcut for auto-formatting your code so that it is the same as Processing.
+We're going to customize the keyboard shortcut for auto-formatting your code so that it is the same for everyone.
 
 1. Go to *Atom>>Keymap...*
 2. At the bottom of the keymap.cson file that pops open, change the keymap for 'atom-beautify:beautify-editor' to *cmd-t*.
