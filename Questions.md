@@ -1,14 +1,14 @@
-Who’s leading. 
-Who’s following. 
-Who’s not following?
+1. Who’s leading. 
+1. Who’s following. 
+1. Who’s not following?
 
-Who matters. 
-Who doesn’t matter?
+1. Who matters. 
+1. Who doesn’t matter?
 
-What are you allowed to do? 
-What are you encouraged to do? 
-What are you forbidden to do? 
-What are people actually doing?
+1. What are you allowed to do? 
+1. What are you encouraged to do? 
+1. What are you forbidden to do? 
+1. What are people actually doing?
 
 What do you accomplish together?
 
