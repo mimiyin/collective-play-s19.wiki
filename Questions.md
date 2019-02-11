@@ -2,13 +2,19 @@
 * Who’s following. 
 * Who’s not following?
 
+***
+
 * Who matters. 
 * Who doesn’t matter?
+
+***
 
 * What are you allowed to do? 
 * What are you encouraged to do? 
 * What are you forbidden to do? 
 * What are people actually doing?
+
+***
 
 * What do you accomplish together?
 
