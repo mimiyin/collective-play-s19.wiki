@@ -14,5 +14,6 @@ Post your expressive outputs here:
 
 # Week 1: Inputs
 Post your inputs here:
-   * Name: [Input]()
+   * Name: [Joe, August, SJ]
+https://glitch.com/edit/#!/trio-collisions?path=server.js:105:29
    * Name: [Input]()
