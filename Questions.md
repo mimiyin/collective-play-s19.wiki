@@ -1,3 +1,9 @@
+* What is a group?
+* What are different types of group?
+* How are they different from each other?
+
+***
+
 * Who’s leading. 
 * Who’s following. 
 * Who’s not following?
