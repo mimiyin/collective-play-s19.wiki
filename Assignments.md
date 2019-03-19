@@ -1,4 +1,13 @@
-# Assignment 1: Create an experience for 3 people:
+
+# Pairs: Create an experience for 2 people:
+   * [Link to Project on Glitch.com](Link) | Names
+   * [Link to Project on Glitch.com](Link) | Names
+   * [Link to Project on Glitch.com](Link) | Names
+   * [Link to Project on Glitch.com](Link) | Names
+   * [Link to Project on Glitch.com](Link) | Names
+   * [Link to Project on Glitch.com](Link) | Names
+
+# Meaningful Outputs: Create an experience for 3 people:
 Post your inputs here:
    * Bora, Casey & Noah: [poly-acky-amory](https://glitch.com/edit/#!/poly-acky-amory)
    * Atharva, Ellie, Rachel: [nose-painting](https://glitch.com/edit/#!/pr-test?path=README.md:1:0)
