@@ -1,6 +1,6 @@
 
 # Pairs: Create an experience for 2 people:
-   * [tilt](https://glitch.com/edit/#!/tilt) | Casey & Noah
+   * [tilt+stomp](https://glitch.com/edit/#!/tilt) | Casey & Noah
    * [balloon-cuckoo](https://glitch.com/~balloon-cuckoo) | Tushar & Ellie
    * [raise me up](https://glitch.com/edit/#!/maze-v2?path=public/input/sketch.js:128:0) | Maya & Bora
    * [popcorn shooter](https://github.com/atharvapatil/collective-play) | SJ & Atharva(Run server for popcorn-play)
