@@ -3,7 +3,7 @@
    * [tilt](https://tilt.glitch.me/) | Casey & Noah
    * [balloon-cuckoo](https://glitch.com/~balloon-cuckoo) | Tushar & Ellie
    * [maze](https://glitch.com/edit/#!/maze-v2?path=public/input/sketch.js:128:0) | Maya & Bora
-   * [popcorn shooter](https://glitch.com/~atharvapatil-collective-play) | SJ & Atharva
+   * [popcorn shooter](https://luck-detective.glitch.me) | SJ & Atharva
    * [Link to Project on Glitch.com](Link) | Names
    * [Link to Project on Glitch.com](Link) | Names
 
