@@ -1,5 +1,5 @@
 # Queues: Create an experience where people their turn:
-   * [Link to Glitch.com project](Link) | Names
+   * [The Mind](https://the-mind.glitch.me/) | August, Maya, Noah
    * [Link to Glitch.com project](Link) | Names
    * [Link to Glitch.com project](Link) | Names
    * [Link to Glitch.com project](Link) | Names
