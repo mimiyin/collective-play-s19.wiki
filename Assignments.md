@@ -1,7 +1,7 @@
 # Queues: Create an experience where people their turn:
    * [The Mind]() | August, Maya, Noah
    * [One Bite at a Time](https://one-bite-at-a-time.glitch.me/) | Casey, Rachel, Tushar
-   * [Link to Glitch.com project](Link) | Names
+   * [Te1e9h0ne](https://github.com/ellielin1014/collective-play-19/tree/another-one) | SJ & Ellie & Jenny
    * [Link to Glitch.com project](Link) | Names
 
 # Pairs: Create an experience for 2 people:
