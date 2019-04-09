@@ -17,5 +17,7 @@
    * Membership in the group validates, elevates you
 * Get a high from being "in a groove" with others
 
-When do groups work? When do they break down?
+***
+
+# When do groups work? When do they break down?
 
