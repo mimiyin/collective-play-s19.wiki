@@ -1,10 +1,13 @@
-# Queues: Create an experience where people their turn:
+### Analog Group Interactions
+   * [Presentation Links]()
+
+### Queues: Create an experience where people their turn:
    * [The Mind](https://mind2.glitch.me/) | August, Maya, Noah
    * [One Bite at a Time](https://one-bite-at-a-time.glitch.me/) | Casey, Rachel, Tushar
    * [Te1e9h0ne](https://github.com/ellielin1014/collective-play-19/tree/another-one) | SJ & Ellie & Jenny
    * [Link to Glitch.com project](Link) | Names
 
-# Pairs: Create an experience for 2 people:
+### Pairs: Create an experience for 2 people:
    * [tilt+stomp](https://glitch.com/edit/#!/tilt) | Casey & Noah
    * [balloon-cuckoo](https://glitch.com/~balloon-cuckoo) | Tushar & Ellie
    * [raise me up](https://glitch.com/edit/#!/maze-v2?path=public/input/sketch.js:128:0) | Maya & Bora
@@ -12,21 +15,9 @@
    * [Two-Ducks](https://glitch.com/edit/#!/join/7fdbbe7a-d556-4e3e-8517-36bd88995cf2) | Rachel & August
    * [Link to Project on Glitch.com](Link) | Names
 
-# Meaningful Outputs: Create an experience for 3 people:
+### Meaningful Outputs: Create an experience for 3 people:
 Post your inputs here:
    * Bora, Casey & Noah: [poly-acky-amory](https://glitch.com/edit/#!/poly-acky-amory)
    * Atharva, Ellie, Rachel: [nose-painting](https://glitch.com/edit/#!/pr-test?path=README.md:1:0)
    * Joe, SJ, August: [Trio](https://glitch.com/edit/#!/trio-collisions?path=server.js:105:29)
    * Jenny, Maya, Tushar: [Define That!](https://glitch.com/edit/#!/grizzled-address)
-
-***
-
-# Week 2: Expressive Outputs
-Post your expressive outputs here:
-   * Name: [Expressive Output]()
-   * Name: [Expressive Output]()
-
-# Week 1: Inputs
-Post your inputs here:
-
-   * Name: [Input]()
