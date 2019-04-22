@@ -2,7 +2,7 @@
    * [Carrot Game](https://raclims.wordpress.com/2019/04/22/group-interaction-observations/)| Rachel
    * [Group Selfie](https://docs.google.com/presentation/d/1HNkeDZJDMDR2ucaj26JHfZYS65t6hyjOAo7iKOXm7tA/edit?usp=sharing) | SJ & Ellie
    * [X-treme Rock Paper Scissors](https://docs.google.com/presentation/d/1tIeaf287pKTTKzRYKUFgoT4iXSfK2OSl894JXd7956A/edit?usp=sharing)| Casey, Jenny, Maya
-   * [Pizza Moat](https://drive.google.com/open?id=1xkjHu6O4TV0GpPMbm6dl6Wa_e0zX9P7j) | Bora, Noah, Tushar
+   * Pizza Moat | [video](https://drive.google.com/open?id=1xkjHu6O4TV0GpPMbm6dl6Wa_e0zX9P7j) | [notes](https://docs.google.com/document/d/1SQLpV4oKHX2iq_nLVnynrXXiT3byAxFqbn_Hon6-3Fw/edit?usp=sharing) | Bora, Noah, Tushar
    * [Conversations](https://www.thatworkedyesterday.com/blog/2019/4/22/collective-play-non-human-playtest) | Atharva, August
 
 ### Queues: Create an experience where people their turn:
