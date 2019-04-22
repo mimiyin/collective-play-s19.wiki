@@ -1,4 +1,5 @@
 ### Analog Group Interactions
+   * [Group Selfie](https://docs.google.com/presentation/d/1HNkeDZJDMDR2ucaj26JHfZYS65t6hyjOAo7iKOXm7tA/edit?usp=sharing) | SJ & Ellie
    * [Presentation Links]()
 
 ### Queues: Create an experience where people their turn:
