@@ -1,5 +1,5 @@
 ### Final Projects: Play-test 1
-   * [High Knee](http://192.168.1.154:8000/red)| SJ & Ellie
+   * [High Knee team red](http://192.168.1.154:8000/red)[Team blue](http://192.168.1.154:8000/blue)| SJ & Ellie
    * [Links to play-test materials]()
    * [Links to play-test materials]()
    * [Links to play-test materials]()
