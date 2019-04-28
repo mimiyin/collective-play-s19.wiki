@@ -1,5 +1,5 @@
 ### Final Projects: Play-test 1
-   * [High Knee](https://www.google.com/?client=safari)| SJ & Ellie
+   * [High Knee](http://192.168.1.154:8000/red)| SJ & Ellie
    * [Links to play-test materials]()
    * [Links to play-test materials]()
    * [Links to play-test materials]()
