@@ -1,5 +1,5 @@
 ### Final Projects: Play-test 1
-   * [Collective High Knee? by SJ & Ellie](server:8000/red , server:8000/blue)
+   * [Collective High Knee? by SJ & Ellie](192.168.1.154:8000/red)
    * [Links to play-test materials]()
    * [Links to play-test materials]()
    * [Links to play-test materials]()
