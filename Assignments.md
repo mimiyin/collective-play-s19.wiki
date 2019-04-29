@@ -2,7 +2,7 @@
    * High Knee - [Team Red](http://192.168.1.154:8000/red) | [Team Blue](http://192.168.1.154:8000/blue) - by SJ & Ellie
    * [Will You](https://will-you.glitch.me/) | Rachel
    * [Blind Bell Orchestre](https://docs.google.com/document/d/1YVl-SChA6qHsp013jtr0jTVhE1RHFd_o2At6EIPsbEU/edit?usp=sharing) | Bora, Noah, Tushar
-   * [Links to play-test materials]()
+   * [Trust Royale](https://trust-royale.glitch.me/) | Atharva, August
    * [Links to play-test materials]()
    * [Links to play-test materials]()
 
