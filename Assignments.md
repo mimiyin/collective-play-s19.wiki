@@ -3,7 +3,7 @@
    * [High Knee](https://tangible-rabbit.glitch.me/input/) | S.J. & Ellie
    * [Will You](https://will-you.glitch.me/) | Rachel
    * Blind Bell Orchestre (QR code) | Bora, Noah & Tushar
-   * [Link to project]() | Name(s)
+   * [Playground Royale](https://playground-royale.glitch.me/) | August & Atharva
    * [Link to project]() | Name(s)
 
 ### Final Projects: Play-test 1
