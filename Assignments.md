@@ -1,7 +1,7 @@
 ### Final Projects
    * [circle of life](https://circle-of-life.glitch.me/) | Maya, Jenny, Casey
    * [High Knee](https://tangible-rabbit.glitch.me/input/) | S.J. & Ellie
-   * [Link to project]() | Name(s)
+   * [Will You](https://will-you.glitch.me/) | Rachel
    * [Link to project]() | Name(s)
    * [Link to project]() | Name(s)
    * [Link to project]() | Name(s)
