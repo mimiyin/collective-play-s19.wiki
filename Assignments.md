@@ -1,5 +1,5 @@
 ### Final Projects
-   * [Link to project]() | Name(s)
+   * [circle of life](https://circle-of-life.glitch.me/) | Maya, Jenny, Casey
    * [Link to project]() | Name(s)
    * [Link to project]() | Name(s)
    * [Link to project]() | Name(s)
