@@ -1,6 +1,6 @@
 ### Final Projects
    * [circle of life](https://circle-of-life.glitch.me/) | Maya, Jenny, Casey
-   * [High Knee](https://tangible-rabbit.glitch.me/input/) | S.J. & Ellie
+   * [High Knee](https://high-knee-rabbit.glitch.me/input/) | S.J. & Ellie
    * [Will You](https://will-you.glitch.me/) | Rachel
    * Blind Bell Orchestre (QR code) | Bora, Noah & Tushar
    * [Playground Royale](https://playground-royale.glitch.me/) | August & Atharva
